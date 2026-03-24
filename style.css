@@ -1,0 +1,82 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+
+nav {
+    text-align: center;
+    background-color: #ddd;
+    padding: 10px;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+
+section {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+
+img {
+    display: block;
+    margin: 10px auto;
+}
+
+
+.buy-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.buy-btn:hover {
+    background-color: gray;
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
